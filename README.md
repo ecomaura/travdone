@@ -8,5 +8,5 @@ Pages: `index.html`, `car-rental.html`, `recruitment.html`, `about.html`, `conta
 ## Before going live
 - Replace the placeholder WhatsApp number `919999999999` (all `wa.me` links and `data-wa-number` in `contact.html`).
 - Replace placeholder phone, email (`info@travdone.com`), address, stats and testimonials.
-- Swap `assets/hero.svg` for a real photo if desired (used as the hero background in `css/style.css`).
+- Hero background is `assets/img/hero-suv.webp` (used as the hero background in `css/style.css`).
 - When you change CSS, JS or logos, bump the `?v=2.0.0` query string on every page.
