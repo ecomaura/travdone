@@ -305,3 +305,9 @@ body.leaving{opacity:0;transition:opacity .25s}
 @media (max-width:1180px){.float-card.f2{display:none}.float-card.f1{top:6%;left:6%}}
 .float-card.f1{top:-6px;left:0}.float-card.f2{top:-60px;right:0}
 @media (max-width:1180px){.float-card.f1{top:-20px;left:6%}}
+
+/* Keep the light design when a mobile browser forces dark mode (e.g. Samsung Internet).
+   Gradients are used because forced dark usually recolours background-color only. */
+:root{color-scheme:only light}
+.site-header{background-image:linear-gradient(rgba(255,255,255,.96),rgba(255,255,255,.96))}
+@media (max-width:960px){.nav-links{background-image:linear-gradient(#fff,#fff)}}
